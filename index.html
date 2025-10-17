@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reflection Document on A3</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="note-container">
+      <div class="note-content">
+        <h1>Interface Design Assessment Reflection</h1>
+
+        <h2>Idea and Overview</h2>
+        <p>
+          My project, Potion Room Synth, is based on the chosen creative prompt
+          of Skeuomorphism. It’s an interactive sound experiment where users
+          drag potion bottles into a cauldron to create music. Each potion adds
+          a different synth sound, and clicking the play button on the cauldron
+          starts the melody. Since my original prototype, the final UI includes
+          more functionality and visual polish. To implement the JavaScript
+          advanced techniques, I added a Math.random() potion to create random
+          melodies with Tone.js and used Date.now() to switch the background
+          between day and night depending on the time.
+        </p>
+
+        <h2>Values</h2>
+        <p>
+          The values I focused on the most were immersion and clarity. I wanted
+          users to understand what to do whilst feeling engaged with the
+          interface. To support this, I added visual cues like glowing effects
+          behind potions to signal interactivity, a play button on the cauldron,
+          and hover effects on the play button itself. The background,
+          decorations, posters, cat, and witchy paraphernalia make the room feel
+          more complete and immersive. I also wanted the interface to evoke a
+          playful, nostalgic feeling, similar to drag-and-drop 2000s games on
+          sites I used to play, like GirlsGoGames.com. The goal was to create a
+          space where users could explore freely, experimenting with potions and
+          sounds, almost like child-like, giving a sense of freedom and
+          curiosity to mess around with the synths/potions.
+        </p>
+
+        <h2>Design and Implementation</h2>
+        <p>
+          Some technical implementations from the previous prototype include
+          changing several potion sounds to different synths for a more dynamic
+          and melodic result, rather than using single-note synthesisers.
+          Instead of the pluck synth, I replaced it with a poly synth using a
+          fat oscillator effect. The metal synths were also placed within a
+          polysynth to prevent glitches and reduce harshness in the sound. I’ve
+          additionally added CSS animations for the potions pouring into the
+          cauldron and for the cauldron bubbling, which makes interactions feel
+          more responsive and aligns better with the creative prompt of
+          skeuomorphism. For visual and interactive implementations, I added
+          drop shadows and hover effects to enhance interactivity with the
+          potions and included a play button directly on the cauldron. This was
+          based on feedback that it wasn’t clear that users needed to click the
+          cauldron to play melodies. I also made a small change to the reset
+          potion; previously, users were confused about its purpose and thought
+          it had glitched or stopped working. To fix this, I added a hanging
+          sign on the potion that says “Clear,” giving users better direction
+          while still encouraging them to experiment freely with all the
+          elements on the page. Another update was the inclusion of the
+          Date.now() technique, which switches the background between day and
+          night themes. I personally created elements such as the window arches,
+          wall, and play/pause button, while some decorative assets and the
+          scenery outside the window were adapted from online resources. My main
+          tool for creating and editing the background was Canva.
+        </p>
+
+        <h2>Improvements</h2>
+        <p>
+          There’s definitely a lot I would’ve liked to include or improve on,
+          maybe with more time or just by taking the time to refine things
+          properly. I’d love to add more visual effects,like having the cat move
+          occasionally or even guide the user through how to use the potions. I
+          also would’ve liked to include some sound effects for the animations
+          to make the experience a bit more immersive. Another thing I think I
+          could’ve improved on is how I organised my code files, since they
+          ended up being a bit messy and caused a few small errors that had to
+          be fixed towards the end.
+        </p>
+
+        <h2>Process and Timeline</h2>
+        <p>
+          Initially, for my prototype, I focused on getting the sound
+          interactions working and setting up some basic aesthetics so I could
+          properly present the vision I had in my head (even though I definitely
+          got sidetracked with the visuals). After that, I shifted my focus to
+          refining the parts of my prototype that received the most feedback,
+          making sure the design felt clear and user-friendly. Later on, I added
+          the day/night background feature and updated the synth types to create
+          a more pleasant and balanced auditory experience. From there, most of
+          my time went into improving the overall look and feel, polishing the
+          UI, adding final animations, and making sure every element felt
+          cohesive. I also spent extra time testing and fine-tuning everything
+          to ensure the whole experience worked smoothly from start to finish.
+        </p>
+
+        <h2>What Was Hard and What I'm Proud Of</h2>
+        <p>
+          The hardest part for me was working with the synths. I ran into a big
+          problem with the metal synth; I didn’t realise it needed to be used
+          inside a poly synth to play different notes rather than just a
+          constant note. Fixing that was stressful and required a lot of digging
+          through the Tone.js documentation, especially since I was new to this;
+          it was tough to find the right places to find a solution or what to
+          research to get my answer. The random note generators and other
+          Tone.js functionality were also challenging since they’re new to me.
+          Something that I’m proud of is that I was able to solve these issues
+          and get the sound interactions working. It’s given me confidence that
+          I can create similar digital media projects that include the use of
+          Tone.js, which I didn’t even know was possible before this class. I’m
+          also really proud of the aesthetic work I put into the project. I
+          spent a lot of time refining the background, adding witchy
+          decorations, posters, and little details like the cat and the potion
+          glow effects. Even though it took extra effort, it makes the interface
+          feel complete, immersive, and playful, which is exactly what I wanted.
+
+    <h2>Links</h2>
+<ul>
+  <li><a href="https://idad2proto.netlify.app/" target="_blank">https://idad2proto.netlify.app/</a></li>
+  <li><a href="https://idad2doc.netlify.app/" target="_blank">https://idad2doc.netlify.app/</a></li>
+  <li><a href="https://github.com/mwrate03/idad-a2" target="_blank">https://github.com/mwrate03/idad-a2</a></li>
+  <li><a href="https://github.com/mwrate03/idad-a2-Doc" target="_blank">https://github.com/mwrate03/idad-a2-Doc</a></li>
+  <li><a href="https://idad-finalui.netlify.app/" target="_blank">https://idad-finalui.netlify.app/</a></li>
+<li><a href="https://github.com/mwrate03/idad-a3Doc" target="_blank">https://github.com/mwrate03/idad-a3Doc</a></li>
+</ul>
+
+          
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

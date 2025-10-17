@@ -1,0 +1,45 @@
+/* Full-page background */
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background: url("witchybackground1.jpg") no-repeat center center / cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Georgia", serif;
+}
+
+.note-container {
+  width: 90%;              /* larger width relative to screen */
+  max-width: 1000px;       /* maximum width so it doesn't get too huge */
+  min-height: 1200px;      /* makes the note taller if needed */
+  margin: 50px auto;       /* centers the note on the page */
+  background: url("note-paper.png") no-repeat center center / contain;
+  position: relative;
+}
+
+.note-content {
+  position: relative;
+  padding: 50px 140px; /* top/bottom 50px, left/right 40px for spacing from edges */
+  padding-bottom: 80px; 
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  font-family: "Cursive", Georgia, serif;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-top: 30px;
+  font-size: 15px;
+  color: #4b2e83;
+}
